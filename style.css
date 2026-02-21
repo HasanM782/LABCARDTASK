@@ -1,0 +1,218 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    background-color: black; /* Bütün arxa planı tam qara edir */
+    height: 100vh;           /* Ekranın tam hündürlüyünü alır */
+    display: grid;           /* Kartı tam mərkəzə gətirmək üçün ən qısa yoldur */
+    place-items: center;     /* Həm yuxarıdan, həm sağ-soldan kartı mərkəzləyir */
+}
+#cards {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+#cards .card {
+    height: 600px;
+    width: 300px;
+    border-radius: 50%;
+}
+
+#cards .card .card-header {
+    height: 300px;
+    width: 300px;
+    background: #8937bf;
+    background: linear-gradient(90deg, rgba(137, 55, 191, 1) 0%, rgba(253, 29, 29, 1) 29%, rgba(252, 176, 69, 1) 92%);
+    position: relative;
+    border-radius: 30px 30px 0px 0px;
+}
+
+#cards .card .card-header .img img {
+    height: 400px;
+    width: 300px;
+    position: absolute;
+    top: -8px;
+    right: -95px;
+    z-index: 2;
+
+
+
+}
+
+#cards .card .card-header .header-title h1 {
+    position: absolute;
+    top: 90px;
+    left: 20px;
+    z-index: 1;
+    color: white;
+}
+
+#cards .card .card-header .header-desc p {
+    position: absolute;
+    top: 150px;
+    left: 20px;
+    z-index: 1;
+    color: white;
+}
+#cards .card .card-header .card-logo {
+
+    position: absolute;
+    top: 20px;
+    left: 20px;
+
+}
+
+#cards .card .card-header .background-word h1{
+    font-size: 125px;
+    
+    opacity: 30%;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    position: absolute;
+    z-index: 1;
+    top: 200px;
+    left: -10px;
+}
+
+#cards .card .card-body {
+    height: 300px;
+    width: 300px;
+    background: #fff;
+    border-radius: 0px 0px 30px 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#cards .card .card-body .card-title h2 {
+    font-size: 20px;
+    color: black;
+   position : relative;
+   top: -100px;
+   left: 25px;
+    
+}
+
+#cards .card .card-body .card-description p {
+    font-size: 13px;
+    color: black;
+    position : relative;
+   top: -70px;
+   left: -90px;
+}
+
+#cards .card .card-body .card-noro{
+    position: relative;
+    top: -100px;
+    left: -75px;
+   background-color: rgb(79, 255, 79);
+    color: white;
+    height: 20px;
+    width: 55px;
+   border-radius: 5px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+ 
+}
+
+#cards .card .card-footer .card-stars i{
+    color: rgb(0, 0, 0);
+    position: relative;
+    top: -200px;
+    left: 30px;
+  
+}
+
+#cards .card .card-footer .item-size h4{
+    color: black;
+    position: relative;
+    top: -190px;
+    left: 20px;
+}
+
+#cards .card .card-footer .item-size .size {
+    color: rgb(0, 0, 0);
+    position: relative;
+    top: -180px;
+    left: 20px;
+    display: flex;
+    
+    align-items: center;
+    gap: 30px;
+}
+
+#cards .card .card-footer .item-size .size .active{
+    background-color: rgb(255, 0, 0);
+    color: white;
+    height: 24px;
+    width: 24px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    
+}
+
+#cards .card .card-footer .color-choice h4{
+    color: black;
+    position: relative;
+    top: -150px;
+    left: 20px;
+}
+
+
+
+#cards .card .item-color {
+    display: flex;
+    align-items: center;
+    gap: 10px;         
+    position: relative;
+    top: -140px;
+    left: 20px;
+}
+
+
+#cards .card .item-color .color {
+    width: 25px;       
+    height: 25px;      
+    border-radius: 50%;
+    cursor: pointer;  
+    transition: 0.2s;  
+}
+
+
+#cards .card .item-color .white {
+    background-color: #1100ff;
+}
+
+#cards .card .item-color .red {
+    background-color: #ff0000;
+}
+
+#cards .card .item-color .green {
+    background-color: #00ff0d;
+}
+#cards .card .item-color .active {
+    outline: 2px solid #000;
+    outline-offset: 3px;     
+}
+
+#cards .card .card-footer .buy-btn {
+    position: relative;
+    top: -170px;
+    left: 170px;
+    background-color: rgb(50, 145, 47);
+    color: rgb(255, 255, 255);
+    height: 50px;
+    width: 150px;
+    border-radius: 5px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
